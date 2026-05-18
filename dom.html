@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Form Validation</title>
+</head>
+<body>
+
+    <form id="form1">
+
+        <input type="text" id="username" placeholder="Enter Username">
+
+        <button type="submit">Login</button>
+
+    </form>
+
+    <h2 id="message"></h2>
+
+    <script>
+
+        let form = document.getElementById("form1");
+
+        form.addEventListener("submit", function(e){
+
+            e.preventDefault();
+
+            let username = document.getElementById("username").value;
+
+            if(username === ""){
+                document.getElementById("message").innerHTML = "Please enter username";
+            }
+            else{
+                document.getElementById("message").innerHTML = "Login Success";
+            }
+
+        });
+
+    </script>
+
+</body>
+</html>
